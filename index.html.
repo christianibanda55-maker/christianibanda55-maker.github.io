@@ -353,14 +353,23 @@ footer {
   </div>
 </section>
 
+
 <section class="contact" id="contact">
   <h2 class="section-title">Contact</h2>
   <div class="line"></div>
 
   <p><strong>Nom :</strong> Christian M. Ibanda</p>
-  <p><strong>Localisation :</strong> RDC</p>
-  <p><strong>Email :</strong> À compléter</p>
-  <p><strong>LinkedIn :</strong> À compléter</p>
+
+  <p><strong>Localisation :</strong>
+  République démocratique du Congo</p>
+
+  <p><strong>Email :</strong>
+    <a href="mailto:christianibanda55@gmail.com">
+      christianibanda55@gmail.com
+    </a>
+  </p>
+
+  <p><strong>Langue :</strong> Français</p>
 </section>
 
 </main>
