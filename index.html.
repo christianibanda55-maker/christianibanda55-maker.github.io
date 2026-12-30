@@ -1,188 +1,359 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio professionnel de Christian M. Ibanda.">
-  <title>Christian M. Ibanda | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio professionnel de Christian M. Ibanda, diplômé en économie. Comptabilité, audit, finance et digitalisation.">
+<title>Christian M. Ibanda | Portfolio professionnel</title>
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+:root {
+  --navy: #14263f;
+  --blue: #203d60;
+  --gold: #b99a58;
+  --white: #ffffff;
+  --light: #f4f6f9;
+  --text: #344054;
+}
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #101827;
-      color: #f5f5f5;
-      line-height: 1.7;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-    header {
-      padding: 25px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #293548;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.7;
+}
 
-    header h2 {
-      color: #60a5fa;
-    }
+header {
+  background: var(--navy);
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
 
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      font-size: 14px;
-    }
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
 
-    .hero {
-      padding: 110px 8%;
-      min-height: 450px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
+.logo span {
+  color: var(--gold);
+}
 
-    .hero p:first-child {
-      color: #60a5fa;
-      font-weight: bold;
-    }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
 
-    h1 {
-      font-size: clamp(36px, 7vw, 65px);
-      line-height: 1.15;
-      margin: 15px 0;
-    }
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
 
-    .hero h3 {
-      color: #aebbd0;
-      font-size: 22px;
-      font-weight: normal;
-    }
+nav a:hover {
+  color: var(--gold);
+}
 
-    .hero .intro {
-      max-width: 600px;
-      margin: 20px 0;
-      color: #cbd5e1;
-    }
+.hero {
+  background: linear-gradient(120deg, #14263f, #27496d);
+  color: white;
+  padding: 110px 9%;
+  min-height: 490px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 
-    .button {
-      display: inline-block;
-      background: #2563eb;
-      color: white;
-      padding: 12px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      width: fit-content;
-      margin-top: 15px;
-    }
+.hero .eyebrow {
+  color: #d7bd80;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
 
-    section {
-      padding: 65px 8%;
-    }
+.hero h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
 
-    section h2 {
-      font-size: 30px;
-      margin-bottom: 20px;
-      color: #60a5fa;
-    }
+.hero h2 {
+  font-size: 21px;
+  font-weight: normal;
+  color: #dce4ed;
+}
 
-    .card {
-      background: #1e293b;
-      padding: 25px;
-      border-radius: 10px;
-      margin-bottom: 18px;
-    }
+.hero p {
+  max-width: 650px;
+  margin-top: 20px;
+  color: #dce4ed;
+}
 
-    footer {
-      text-align: center;
-      padding: 30px;
-      border-top: 1px solid #293548;
-      color: #94a3b8;
-    }
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  text-decoration: none;
+  padding: 12px 24px;
+  margin-top: 25px;
+  width: fit-content;
+  font-weight: bold;
+  border-radius: 3px;
+}
 
-    @media(max-width: 600px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-      }
+section {
+  padding: 75px 9%;
+}
 
-      nav a {
-        margin: 0 7px;
-      }
-    }
-  </style>
+.section-title {
+  color: var(--navy);
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.line {
+  width: 55px;
+  height: 3px;
+  background: var(--gold);
+  margin-bottom: 30px;
+}
+
+.about {
+  background: var(--light);
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border: 1px solid #e4e8ee;
+  border-radius: 5px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background: #edf1f6;
+  color: var(--navy);
+  padding: 7px 13px;
+  margin: 5px;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+.date {
+  color: #9a7a39;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.contact {
+  background: var(--navy);
+  color: white;
+}
+
+.contact .section-title {
+  color: white;
+}
+
+.contact p {
+  margin: 12px 0;
+}
+
+.contact a {
+  color: #e0c581;
+  text-decoration: none;
+}
+
+footer {
+  background: #0c192a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+@media(max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 85px 7%;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-  <h2>Christian Ibanda.</h2>
+  <div class="logo">CMI<span>.</span></div>
   <nav>
-    <a href="#about">Profil</a>
+    <a href="#accueil">Accueil</a>
+    <a href="#profil">Profil</a>
     <a href="#formation">Formation</a>
-    <a href="#competences">Compétences</a>
+    <a href="#expertise">Expertise</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
-  <div class="hero">
-    <p>BIENVENUE SUR MON PORTFOLIO</p>
-    <h1>Christian M. Ibanda</h1>
-    <h3>Profil professionnel & parcours académique</h3>
-    <p class="intro">
-      Découvrez mon parcours, mes compétences,
-      mes projets et mes ambitions professionnelles.
+
+<div class="hero" id="accueil">
+  <div class="eyebrow">PORTFOLIO PROFESSIONNEL</div>
+
+  <h1>Christian M.<br>Ibanda</h1>
+
+  <h2>Économie | Comptabilité | Audit</h2>
+
+  <p>
+    Diplômé en économie, intéressé par la gestion financière,
+    l'analyse comptable et les enjeux de la transformation
+    numérique des organisations.
+  </p>
+
+  <a href="#profil" class="button">Découvrir mon parcours</a>
+</div>
+
+<section class="about" id="profil">
+  <h2 class="section-title">Profil professionnel</h2>
+  <div class="line"></div>
+
+  <div class="card">
+    <p>
+      Titulaire d'une licence en économie de l'Université
+      Protestante au Congo (UPC), je m'intéresse aux
+      problématiques économiques, financières et comptables
+      ainsi qu'à l'amélioration des pratiques de gestion.
     </p>
-    <a class="button" href="#about">Découvrir mon profil</a>
+    <br>
+    <p>
+      Mon parcours académique m'a permis de développer
+      un intérêt particulier pour la comptabilité,
+      l'audit, l'analyse financière et la digitalisation
+      des processus organisationnels.
+    </p>
+    <br>
+    <p>
+      Mon ambition est de poursuivre mon développement
+      professionnel et de contribuer à la performance
+      et à la fiabilité de l'information financière.
+    </p>
+  </div>
+</section>
+
+<section id="formation">
+  <h2 class="section-title">Formation académique</h2>
+  <div class="line"></div>
+
+  <div class="card">
+    <div class="date">PARCOURS UNIVERSITAIRE</div>
+    <h3>Licence en économie</h3>
+    <p>Université Protestante au Congo (UPC)</p>
+    <p>Faculté des sciences économiques et de gestion.</p>
+  </div>
+</section>
+
+<section class="about" id="expertise">
+  <h2 class="section-title">Domaines d'intérêt</h2>
+  <div class="line"></div>
+
+  <div class="card">
+    <h3>Comptabilité et audit</h3>
+    <p>
+      Fiabilité de l'information comptable, contrôle,
+      principes comptables et audit financier.
+    </p>
   </div>
 
-  <section id="about">
-    <h2>À propos de moi</h2>
-    <div class="card">
-      Je suis Christian M. Ibanda.
-      Ce portfolio présente mon parcours,
-      mes compétences et mes objectifs professionnels.
-    </div>
-  </section>
+  <div class="card">
+    <h3>Finance et analyse</h3>
+    <p>
+      Analyse financière, gestion des ressources
+      et aide à la décision.
+    </p>
+  </div>
 
-  <section id="formation">
-    <h2>Formation</h2>
-    <div class="card">
-      <h3>Parcours académique</h3>
-      <p>Établissement : À compléter</p>
-      <p>Diplôme : À compléter</p>
-      <p>Année : À compléter</p>
-    </div>
-  </section>
+  <div class="card">
+    <h3>Digitalisation</h3>
+    <p>
+      Transformation numérique des organisations,
+      automatisation et amélioration des processus comptables.
+    </p>
+  </div>
 
-  <section id="competences">
-    <h2>Compétences</h2>
-    <div class="card">
-      <p>Gestion et administration</p>
-      <p>Analyse et organisation</p>
-      <p>Communication professionnelle</p>
-      <p>Outils numériques</p>
-    </div>
-  </section>
+  <div class="card">
+    <h3>Outils et référentiels</h3>
+    <p>
+      OHADA, SYSCOHADA et Power BI :
+      domaines d'apprentissage et de développement.
+    </p>
+  </div>
+</section>
 
-  <section id="contact">
-    <h2>Me contacter</h2>
-    <div class="card">
-      <p>Email : À compléter</p>
-      <p>Localisation : République démocratique du Congo</p>
-      <p>LinkedIn : À compléter</p>
-    </div>
-  </section>
+<section id="projets">
+  <h2 class="section-title">Travaux académiques</h2>
+  <div class="line"></div>
+
+  <div class="card">
+    <div class="date">TRAVAIL DE FIN DE CYCLE</div>
+    <h3>Digitalisation de l'information comptable</h3>
+    <p>
+      Impact de la digitalisation sur la qualité de
+      l'information comptable : menace ou opportunité
+      pour l'expert-comptable ?
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact</h2>
+  <div class="line"></div>
+
+  <p><strong>Nom :</strong> Christian M. Ibanda</p>
+  <p><strong>Localisation :</strong> RDC</p>
+  <p><strong>Email :</strong> À compléter</p>
+  <p><strong>LinkedIn :</strong> À compléter</p>
+</section>
+
 </main>
 
 <footer>
-  © 2026 Christian M. Ibanda — Tous droits réservés.
+  © 2026 Christian M. Ibanda.
+  Tous droits réservés.
 </footer>
 
 </body>
