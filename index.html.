@@ -1,1 +1,191 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio professionnel de Christian M. Ibanda.">
+  <title>Christian M. Ibanda | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #101827;
+      color: #f5f5f5;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #293548;
+    }
+
+    header h2 {
+      color: #60a5fa;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 110px 8%;
+      min-height: 450px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero p:first-child {
+      color: #60a5fa;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(36px, 7vw, 65px);
+      line-height: 1.15;
+      margin: 15px 0;
+    }
+
+    .hero h3 {
+      color: #aebbd0;
+      font-size: 22px;
+      font-weight: normal;
+    }
+
+    .hero .intro {
+      max-width: 600px;
+      margin: 20px 0;
+      color: #cbd5e1;
+    }
+
+    .button {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      width: fit-content;
+      margin-top: 15px;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    section h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+      color: #60a5fa;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 10px;
+      margin-bottom: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid #293548;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>Christian Ibanda.</h2>
+  <nav>
+    <a href="#about">Profil</a>
+    <a href="#formation">Formation</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <p>BIENVENUE SUR MON PORTFOLIO</p>
+    <h1>Christian M. Ibanda</h1>
+    <h3>Profil professionnel & parcours académique</h3>
+    <p class="intro">
+      Découvrez mon parcours, mes compétences,
+      mes projets et mes ambitions professionnelles.
+    </p>
+    <a class="button" href="#about">Découvrir mon profil</a>
+  </div>
+
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <div class="card">
+      Je suis Christian M. Ibanda.
+      Ce portfolio présente mon parcours,
+      mes compétences et mes objectifs professionnels.
+    </div>
+  </section>
+
+  <section id="formation">
+    <h2>Formation</h2>
+    <div class="card">
+      <h3>Parcours académique</h3>
+      <p>Établissement : À compléter</p>
+      <p>Diplôme : À compléter</p>
+      <p>Année : À compléter</p>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="card">
+      <p>Gestion et administration</p>
+      <p>Analyse et organisation</p>
+      <p>Communication professionnelle</p>
+      <p>Outils numériques</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Me contacter</h2>
+    <div class="card">
+      <p>Email : À compléter</p>
+      <p>Localisation : République démocratique du Congo</p>
+      <p>LinkedIn : À compléter</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Christian M. Ibanda — Tous droits réservés.
+</footer>
+
+</body>
+</html>
+
